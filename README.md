@@ -37,7 +37,7 @@ const usersArray = [
   }
 ]
 
-const usersObject = [
+const usersObject = {
   Spongebob: {
     id: 214,
     username: 'Spongebob',
@@ -53,11 +53,11 @@ const usersObject = [
     username: 'Patrick',
     password: 'whoareyoupeople???'
   }
-]
+}
 ```
 
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
 
 ### Response
 
-Add your response here...
+In this use case, `usersObject` would be a better way of storing data about user profiles than `usersArray` because it would be easier to access the data of a specific user using the **key** that stores the object. If we were to use `usersArray` instead, we'd have to **iterate** through each element of the array in order to find the object that we're looking for. One tradeoff to using `usersObject` is if we wanted to add a new piece of data to every object, it would be more work to implement that data with an object of objects rather than just iterating through an array of objects.
